@@ -5,7 +5,7 @@
 1. Unzip Archive "Xfer Records - Serum 2 v2.1.5" (password: serum) in any folder
 2. Install "Install_Xfer_Serum2_v2.1.5", its serum 2 without crack
 3. After installing Serum, do not open your DAW or search for the plugin. First, go to the Update folder and install the "Xfer Records Serum 2 v2.1.5 update" crack
-4. Now click "manage plugins" in your DAW and setup is complete.
+4. Now click "manage plugins" in your DAW and setup is complete
    
 If the crack doesn't open or gives an error, run it as administrator.
 
